@@ -1,14 +1,14 @@
 Table of Contents
 1. [Create a table in GitHub Wiki](create-a-table-in-github-wiki)
 1. [How to set up a Wi-Fi Router](how-to-set-up-a-wi-fi-router)
-
+1. [Dayparting](dayparting)
 
 
 
 ***
 # Create a Table in GitHub Wiki
 
-#### Tables are a very useful way to organize information and with just a few characters, you can create your own table in GitHub Wiki. 
+Tables are a very useful way to organize information and with just a few characters, you can create your own table in GitHub Wiki. 
 
 ## A table must have:
 
@@ -85,4 +85,24 @@ Table of Contents
 By following these steps, you should now have a fully functional Wi-Fi router. If you encounter any issues during the setup process, consult the manual that came with the router or contact the manufacturer for assistance.
 
 
+***
+# Dayparting
 
+Dayparting allows you to schedule playlists or presentations at specific times of the day or on specific days of the week by using Smart Groups.
+
+Dayparting is a great tool if you wish to automate your content, weeks, or even months ahead.
+_Note_: When no content is programmed via dayparting for a specific date/time, your players will display the campaign or campaigns that were previously assigned to them.
+
+1. Select your Smart Group from the drop-down menu
+
+_Note_: for more information on Smart Groups, please refer to [this](https://zynchro.helpdocs.com/SmartGroups/2-smart-groups) article
+
+1. Choose whether you want your presentations and playlists to play on all the players in your Smart Group at their respective local times or at the same Central Time
+
+3. Right-click on any time slot and click on Create New Appointment
+
+4. Fill in all fields
+
+5. Click Save to confirm your appointment
+
+6. Repeat these steps until you have created as many appointments as needed
