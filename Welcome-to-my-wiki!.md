@@ -7,3 +7,5 @@ I have a proven track record of collaborating with cross-functional teams, subje
 Additionally, I have experience in managing documentation projects, ensuring that all documentation is completed on time, within budget, and to the required quality standards.
 
 As a highly motivated and detail-oriented professional, I am committed to delivering technical documentation that meets the needs of the organization and its users.
+
+You can contact me at [suzanne.rubinstein1@gmail.com](mailto:suzanne.rubinstein1@gmail.com)
