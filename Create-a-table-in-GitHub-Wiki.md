@@ -1,4 +1,4 @@
-Tables are a very useful way to organize information and with just a few characters, you can create your own table in GitHub Wiki. 
+#### Tables are a very useful way to organize information and with just a few characters, you can create your own table in GitHub Wiki. 
 
 ## A table must have:
 
