@@ -7,13 +7,14 @@ Tables are a very useful way to organize information and with just a few charact
 * At least three hyphens in each column of the header row.
 
 ## An example of the correct formatting is:
-<img width="269" alt="Screenshot 2023-02-14 at 15 15 04" src="https://user-images.githubusercontent.com/28905225/218864771-46ba30f2-7bd0-45ac-b915-6e3b64fbb534.png">
+<img width="211" alt="Screenshot 2023-02-14 at 15 26 25" src="https://user-images.githubusercontent.com/28905225/218866785-2e97aaf3-4549-468a-a4fd-4c0b5226e398.png">
+
 
 ## If you have correctly created a table, it should look like this:
 
- First Header  | Second Header 
- ------------- | ------------- 
- Content Cell  | Content Cell  
- Content Cell  | Content Cell  
+ Header    |  Header 
+ --------- | --------- 
+ Content   | Content   
+ Content   | Content  
  
 
