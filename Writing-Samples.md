@@ -2,6 +2,7 @@ Table of Contents
 1. [Create a table in GitHub Wiki](#create-a-table-in-github-wiki)
 1. [How to set up a Wi-Fi Router](#how-to-set-up-a-wi-fi-router)
 1. [Dayparting](#dayparting)
+1. [How to make a peanut butter and jelly sandwich](#)
 
 
 
@@ -106,3 +107,32 @@ _Note_: for more information on Smart Groups, please refer to [this](https://zyn
 5. Click Save to confirm your appointment
 
 6. Repeat these steps until you have created as many appointments as needed
+
+***
+
+How to make a peanut butter and jelly sandwich
+A peanut butter and jelly sandwich can also be called a PB&J. It is a sandwich
+consisting of two slices of bread, one with a layer of peanut butter, and the other one
+with jelly or jam. This tutorial will show you how to make a standard peanut butter and
+jelly sandwich.
+
+Requirements
+* Peanut butter
+* Jelly or jam
+* 2 slices of sandwich bread
+* Plate
+* Knife
+
+Steps
+1. Take the two slices of bread and lay them side by side on the plate.
+1. Use a knife to scoop a preferred amount of peanut butter out of the peanut butter
+jar and spread it evenly onto one of the slices of bread.
+Note: If necessary, stir the peanut butter to make a smoother mixture and distribute the oil
+that may have settled.
+1. Use the knife to scoop a preferred amount of jelly out of the jelly jar and spread it
+evenly onto the other slice of bread.
+1. Place the two slices of bread together with the peanut butter and jelly sides
+facing each other.
+1. Place the sandwich on the plate and use the knife to cut the sandwich in half or
+into smaller pieces, if desired.
+1. Enjoy your peanut butter and jelly sandwich!
