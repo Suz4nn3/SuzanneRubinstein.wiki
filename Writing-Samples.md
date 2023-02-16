@@ -110,7 +110,8 @@ _Note_: for more information on Smart Groups, please refer to [this](https://zyn
 
 ***
 
-How to make a peanut butter and jelly sandwich
+# How to make a peanut butter and jelly sandwich
+
 A peanut butter and jelly sandwich can also be called a PB&J. It is a sandwich
 consisting of two slices of bread, one with a layer of peanut butter, and the other one
 with jelly or jam. This tutorial will show you how to make a standard peanut butter and
