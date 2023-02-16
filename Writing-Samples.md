@@ -3,7 +3,7 @@ Table of Contents
 1. [How to set up a Wi-Fi Router](#how-to-set-up-a-wi-fi-router)
 1. [Dayparting](#dayparting)
 1. [How to make a peanut butter and jelly sandwich](#how-to-make-a-peanut-butter-and-jelly-sandwich)
-1. [Zynchro Intro Video]
+1. [Zynchro Intro Video](#zynchro-intro-video)
 
 
 
@@ -140,5 +140,7 @@ into smaller pieces, if desired.
 1. Enjoy your peanut butter and jelly sandwich!
 
 ***
+# Zynchro Intro Video
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/E3eP4kABs2Q/0.jpg)](https://www.youtube.com/watch?v=E3eP4kABs2Q "Zynchro Intro Video")
+
+[![Zynchro Intro Video](http://img.youtube.com/vi/E3eP4kABs2Q/0.jpg)](https://www.youtube.com/watch?v=E3eP4kABs2Q "Zynchro Intro Video")
