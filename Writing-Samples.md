@@ -109,18 +109,16 @@ _Note_: When no content is programmed via dayparting for a specific date/time, y
 
 4. Click Save to confirm your appointment
 
-_Note_:When creating an appointment, if it coincides with a previously scheduled appointment, it will not be created and you will see a notification screen.
-
-![image](https://user-images.githubusercontent.com/28905225/219514055-9f4b8c2d-4ab7-4e74-8916-a1af73155973.png)
+_Note_: When creating an appointment, if it coincides with a previously scheduled appointment, it will not be created and you will see a notification screen.
 
 ![image](https://user-images.githubusercontent.com/28905225/219514097-9f46b25b-aa93-4e5f-a7d6-3022bc420a9b.png)
 
 
-5. To edit an existing appointment, right-click on it and then selecting the Edit Appointment option.
+5. To edit an existing appointment, right-click on it and then select the Edit Appointment option.
 
 ![image](https://user-images.githubusercontent.com/28905225/219514210-2d98dd79-bfc9-4e16-87ec-944454d34603.png)
 
-_Note_:If the appointment is a recurring one, when editing, you will have the option to edit only that occurrence or all events in that series.
+_Note_: If the appointment is a recurring one, when editing, you will have the option to edit only that occurrence or all events in that series.
 
 
 6. Once all your appointments have been scheduled, click the save button on the bottom of your screen. 
