@@ -95,19 +95,38 @@ Dayparting allows you to schedule playlists or presentations at specific times o
 Dayparting is a great tool if you wish to automate your content, weeks, or even months ahead.
 _Note_: When no content is programmed via dayparting for a specific date/time, your players will display the campaign or campaigns that were previously assigned to them.
 
-1. Select your Smart Group from the drop-down menu
+1. In the main menu, go to Content > Daypart
 
-_Note_: for more information on Smart Groups, please refer to [this](https://zynchro.helpdocs.com/SmartGroups/2-smart-groups) article
+2. Right-click on any time slot and click on Create New Appointment
 
-1. Choose whether you want your presentations and playlists to play on all the players in your Smart Group at their respective local times or at the same Central Time
+![image](https://user-images.githubusercontent.com/28905225/219513374-e78c076d-8cde-4220-b1cc-8fff9bc82375.png)
 
-3. Right-click on any time slot and click on Create New Appointment
 
-4. Fill in all fields
+3. A window will open for you to configure the type of content (presentation or playlist), start time and date, whether it is a repeating occurrence, and other options.
 
-5. Click Save to confirm your appointment
+![image](https://user-images.githubusercontent.com/28905225/219514013-687b626a-5353-4966-8fdb-f89710963623.png)
 
-6. Repeat these steps until you have created as many appointments as needed
+
+4. Click Save to confirm your appointment
+
+_Note_:When creating an appointment, if it coincides with a previously scheduled appointment, it will not be created and you will see a notification screen.
+
+![image](https://user-images.githubusercontent.com/28905225/219514055-9f4b8c2d-4ab7-4e74-8916-a1af73155973.png)
+
+![image](https://user-images.githubusercontent.com/28905225/219514097-9f46b25b-aa93-4e5f-a7d6-3022bc420a9b.png)
+
+
+5. To edit an existing appointment, right-click on it and then selecting the Edit Appointment option.
+
+![image](https://user-images.githubusercontent.com/28905225/219514210-2d98dd79-bfc9-4e16-87ec-944454d34603.png)
+
+_Note_:If the appointment is a recurring one, when editing, you will have the option to edit only that occurrence or all events in that series.
+
+
+6. Once all your appointments have been scheduled, click the save button on the bottom of your screen. 
+
+
+7. Repeat these steps until you have created as many appointments as needed
 
 ***
 
