@@ -3,6 +3,7 @@ Table of Contents
 1. [How to set up a Wi-Fi Router](#how-to-set-up-a-wi-fi-router)
 1. [Dayparting](#dayparting)
 1. [How to make a peanut butter and jelly sandwich](#how-to-make-a-peanut-butter-and-jelly-sandwich)
+1. [Zynchro Intro Video]
 
 
 
@@ -137,3 +138,7 @@ facing each other.
 1. Place the sandwich on the plate and use the knife to cut the sandwich in half or
 into smaller pieces, if desired.
 1. Enjoy your peanut butter and jelly sandwich!
+
+***
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=E3eP4kABs2Q "Zynchro Intro Video")
