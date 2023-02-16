@@ -1,7 +1,7 @@
 Table of Contents
-1. [Create a table in GitHub Wiki](create-a-table-in-github-wiki)
-1. [How to set up a Wi-Fi Router](how-to-set-up-a-wi-fi-router)
-1. [Dayparting](dayparting)
+1. [Create a table in GitHub Wiki](#create-a-table-in-github-wiki)
+1. [How to set up a Wi-Fi Router](#how-to-set-up-a-wi-fi-router)
+1. [Dayparting](#dayparting)
 
 
 
