@@ -141,4 +141,4 @@ into smaller pieces, if desired.
 
 ***
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=E3eP4kABs2Q "Zynchro Intro Video")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/E3eP4kABs2Q/0.jpg)](https://www.youtube.com/watch?v=E3eP4kABs2Q "Zynchro Intro Video")
